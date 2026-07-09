@@ -8,6 +8,7 @@ This HR Analytics Dashboard provides insights into employee performance, workfor
 - Power Query
 - DAX
 - Data Visualization
+  
 
 ## Dashboard Features
 - Total Employees
@@ -33,3 +34,5 @@ This HR Analytics Dashboard provides insights into employee performance, workfor
 
 ## Author
 **Asma Akbarali**
+
+Note: The original dataset is not included because of GitHub file size limitations.
